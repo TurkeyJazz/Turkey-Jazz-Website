@@ -161,11 +161,25 @@ header {
 
 .card {
     background: var(--dark-secondary);
+    position: relative;
+    cursor: pointer;
     padding: 2rem;
     border-radius: 10px;
     border: 1px solid #222;
     transition: transform 0.3s ease,
                 border-color 0.3s ease;
+}
+
+.card-link {
+    text-decoration: none;
+    color: var(--gold);
+    transition: color 0.3s ease;
+}
+
+.card-link::after {
+    content: "";
+    position: absolute;
+    inset: 0;
 }
 
 .card:hover {
