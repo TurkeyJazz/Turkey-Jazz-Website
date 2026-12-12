@@ -1,0 +1,4 @@
+!Scripts/wasm/
+!Scripts/wasm/*.wasm
+!Scripts/wasm/*.js
+target/
