@@ -1,4 +1,6 @@
 !Scripts/wasm/
 !Scripts/wasm/*.wasm
 !Scripts/wasm/*.js
+!Scripts/wasm/*.ts
+!Scripts/wasm/members.js
 target/
