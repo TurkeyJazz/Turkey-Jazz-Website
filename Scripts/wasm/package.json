@@ -1,0 +1,15 @@
+{
+  "name": "members",
+  "type": "module",
+  "version": "0.1.0",
+  "files": [
+    "members_bg.wasm",
+    "members.js",
+    "members.d.ts"
+  ],
+  "main": "members.js",
+  "types": "members.d.ts",
+  "sideEffects": [
+    "./snippets/*"
+  ]
+}
