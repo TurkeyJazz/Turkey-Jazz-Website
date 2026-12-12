@@ -21,6 +21,10 @@
 </body>
 <body>
     <div id="members-container"></div>
-    <script src="Scripts/Members.js"></script>
+    <script type="module">
+        import init from "./Scripts/wasm/members.js";
+
+        await init();
+    </script>
 </body>
 </html>
