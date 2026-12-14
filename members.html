@@ -4,23 +4,28 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Members</title>
-    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="sharedstyles.css">
+    <link rel="sytlesheet" href="members.css">
     <script src="JsonReader.js" defer></script>
 </head>
 </html>
-<nav>
-    <ul>
-        <li><a href="index.html">Home</a></li>
-        <li><a href="about.html" class="nav-button">About</a></li>
-        <li><a href="contact.html" class="nav-button">Contact</a></li>
-        <li><a href="members.html" class="nav-button">Members</a></li>
-    </ul>
-</nav>
+<nav class="navbar">
+    <div class="logo">
+    <a href="index.html">Turkey Jazz</a>
+    </div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html" class="nav-button">About</a></li>
+            <li><a href="contact.html" class="nav-button">Contact</a></li>
+            <li><a href="members.html" class="nav-button">Members</a></li>
+        </ul>
+    </nav>
 <body>
     <h1>Our Members</h1>
 </body>
 <body>
     <div id="members-container"></div>
+    <!--use the generated script from the rust build, not the old one in /Scripts-->
     <script type="module">
         import init from "./Scripts/wasm/members.js";
 

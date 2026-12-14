@@ -1,3 +1,6 @@
+/* DONT USE THIS STYLESHEET!!
+THE ONLY REASON ITS STILL HERE IS BECAUSE IM TOO SCARED TO DELETE IT! */
+
 nav ul {
     list-style-type: none;
     margin: 0;
@@ -24,6 +27,7 @@ nav li a:hover {
     background-color: #111;
 }
 
+/* socials */
 .socials {
   display: flex;
   gap: 16px;
