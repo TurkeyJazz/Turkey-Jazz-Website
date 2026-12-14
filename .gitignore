@@ -1,0 +1,36 @@
+#cargo build
+target/
+
+#rust ide
+.vscode/settings.json
+.idea/
+
+#rust backups
+**/*.rs.bk
+
+#wasm pack cache
+/pkg/.cache/
+
+#temp cargo files
+**/*.d
+
+#windows
+Thumbs.db
+Desktop.ini
+
+#logs
+*.log
+
+#node
+
+node_modules/
+
+#KEEP THESE
+
+!Data/**
+!Images/**
+!Scripts/**
+!*.htmls
+!*.css
+!README.md
+!CNAME
